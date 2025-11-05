@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Saldo Bank</title>
+</head>
+<body>
+
+    <h2>Form Perhitungan Saldo Akhir</h2>
+    
+    <form action="proses.php" method="POST">
+        <div>
+            <label for="saldo_awal">Saldo Awal (Rp):</label><br>
+            <input type="number" id="saldo_awal" name="saldo_awal" placeholder="Contoh: 1000000" required>
+        </div>
+        <br>
+        <div>
+            <label for="bunga">Besar Bunga per Bulan (%):</label><br>
+            <input type="text" id="bunga" name="bunga_perbulan" placeholder="Contoh: 0.25" required>
+        </div>
+        <br>
+        <div>
+            <label for="bulan">Lama Bulan:</label><br>
+            <input type="number" id="bulan" name="lama_bulan" placeholder="Contoh: 11" required>
+        </div>
+        <br>
+        <div>
+            <input type="submit" name="submit" value="Hitung Saldo Akhir">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+</html>

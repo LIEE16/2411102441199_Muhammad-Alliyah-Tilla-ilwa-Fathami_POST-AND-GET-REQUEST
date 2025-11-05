@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Pecahan Uang</title>
+</head>
+<body>
+
+    <h2>Form Perhitungan Pecahan Uang</h2>
+    
+    <form action="hitung_pecahan.php" method="POST">
+        <div>
+            <label for="jumlah_uang">Masukkan Jumlah Uang (Rp):</label><br>
+            <input type="number" id="jumlah_uang" name="jumlah_uang" placeholder="Contoh: 1575250" required>
+        </div>
+        <br>
+        <div>
+            <input type="submit" name="submit" value="Hitung Pecahan">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+</html>
